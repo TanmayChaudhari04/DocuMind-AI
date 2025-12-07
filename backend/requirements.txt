@@ -12,3 +12,5 @@ langchain-community
 ollama
 requests
 python-multipart
+groq
+ffmpeg-python
